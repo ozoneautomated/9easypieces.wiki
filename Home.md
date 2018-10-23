@@ -8,6 +8,6 @@ My goals are simplicity and correctness.
 
 All examples include an mk file which will build all source files by simply typing mk or mk and then the example name. 
 
-I use the [9front](http://9front.org/) operating system for all development and testing. All else is heresy.
+I use the [9front](http://9front.org/) operating system for development and testing. All else is heresy.
 
 I am also a participant on [9gridchan](http://www.9gridchan.org/).
